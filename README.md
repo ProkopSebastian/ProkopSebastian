@@ -20,7 +20,11 @@ Cross-platform Flutter productivity app with authentication, goals, statistics, 
 
 ## Tech Stack
 
-Python, SQL, C#, Dart, Docker, Kafka, Spark, MLflow, Great Expectations, LangGraph, ChromaDB, OpenAI API, Streamlit, Flutter, GitHub Actions, PostgreSQL.
+**Data Engineering:** Python, SQL, Airflow, NiFi, Kafka, Spark, Delta Lake, Iceberg, MinIO/S3, Dremio  
+**ML & MLOps:** TensorFlow, Keras, scikit-learn, MLflow, Great Expectations, model serving  
+**LLM Systems:** OpenAI API, LangChain, LangGraph, RAG, embeddings, context engineering  
+**Software & DevOps:** C++, C#, Docker, AWS, GitHub Actions, Kubernetes basics  
+**Apps:** Flutter, Streamlit
 
 ## Interests
 
